@@ -27,10 +27,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-revealjs-social
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-social social card: the extension name and the \"extension\" badge over the line \"Add rich social-card previews to Reveal.js slide decks\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-social: the name over the line 'Add Open Graph and Twitter card meta tags to the head of Reveal.js slides.', with the type filter under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-social social card: the extension name and the \"extension\" badge over the line \"Add rich social-card previews to Reveal.js slide decks\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-social: the name over the line 'Add Open Graph and Twitter card meta tags to the head of Reveal.js slides.', with the type filter under a thin line."
   repo-subdir: docs
   page-navigation: true
   # atelier defaults search to an overlay button in the navbar. With no navbar
