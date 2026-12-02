@@ -1,0 +1,13 @@
+---
+title: "Social fixture"
+description: "Fixture description."
+format:
+  revealjs:
+    embed-resources: false
+filters:
+  - social
+---
+
+## Slide
+
+Text.

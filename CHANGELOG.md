@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- feat: Add the guard for the `enabled` switch.
+  A deck that sets `enabled: false` under `extensions.social` now gets no card tags, and the extension checks the configuration once for every deck.
+
 ## 1.1.1 (2026-09-23)
 
 ### Bug Fixes

@@ -18,6 +18,18 @@ quarto add mcanouil/quarto-revealjs-social@1.1.1
 This will install the extension under the `_extensions` subdirectory.
 If you are using version control, you will want to check in this directory.
 
+## Turning the filter off
+
+Set `enabled: false` under `extensions.social` in the front matter of a deck, and the filter adds no tag to that deck.
+
+```yaml
+extensions:
+  social:
+    enabled: false
+```
+
+Put the same block in `_quarto.yml` to turn the filter off for a whole project.
+
 ## Documentation
 
 The full documentation lives at <https://m.canouil.dev/quarto-revealjs-social/>: every tag and where its value comes from, all the options, the overlap with Quarto's own metadata, and two decks to compare.

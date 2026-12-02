@@ -1,0 +1,9 @@
+---
+title: "Social fixture"
+description: "Fixture description."
+format: html
+filters:
+  - social
+---
+
+Text.
