@@ -26,9 +26,6 @@ local check = require(quarto.utils.resolve_path('_vendor/quarto-lua-modules/sche
 --- The validator is injected rather than required by the check module, so the
 --- two vendored sources stay independent of where the other was placed.
 ---
---- The extension contributes a filter and no shortcode, so the check runs from
---- a `Meta` handler that leaves the metadata unchanged.
----
 --- A schema that cannot be read is reported by the module as an error and the
 --- render carries on: a configuration file must not stop a document.
 local checker = check.new(schema, EXTENSION_NAME)
@@ -126,18 +123,7 @@ end
 --- @param doc pandoc.Pandoc The document being processed
 --- @return pandoc.Pandoc The (possibly extended) document
 local function process_document(doc)
-  if not quarto.doc.is_format('revealjs') then
-    return doc
-  end
-
   local meta = doc.meta
-
-  -- The schema decides what counts as false. It refuses `no`, which is then
-  -- reported and leaves the filter running. The `Meta` pass above resolves the
-  -- value before this one runs.
-  if checker:option('enabled') == false then
-    return doc
-  end
 
   local title = resolve(meta, { { 'open-graph', 'title' }, { 'twitter-card', 'title' }, { 'title' } }, 'title')
   local description = resolve(
@@ -234,18 +220,14 @@ local function process_document(doc)
   return doc
 end
 
---- Check the document configuration against the extension schema.
---- The metadata is returned unchanged: this pass reports only.
---- @param meta pandoc.Meta The document metadata
---- @return pandoc.Meta The metadata, unchanged
-local function check_options(meta)
-  if quarto.doc.is_format('revealjs') then
-    checker:options(meta)
-  end
-  return meta
+--- The guard checks the document configuration from a `Meta` pass of its own,
+--- and runs the filter only when the document leaves `enabled` on.
+--- Other formats get no filter, so they stay silent.
+--- @type table
+if not quarto.doc.is_format('revealjs') then
+  return {}
 end
 
-return {
-  { Meta = check_options },
+return check.guard(checker, {
   { Pandoc = process_document }
-}
+})
