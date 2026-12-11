@@ -1,0 +1,25 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-revealjs-social"
+inputs:
+  - _samples
+  - ../_extensions/social
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: social-html-card-with
+    source: _output/card-with.html
+    kind: html
+    viewport: {width: 800, height: 500}
+  - name: social-html-card-without
+    source: _output/card-without.html
+    kind: html
+    viewport: {width: 800, height: 500}
+  - name: social-revealjs-attribution
+    source: _output/deck-with.html
+    kind: revealjs
+    target: "#/attribution"
+    viewport: {width: 1280, height: 720}

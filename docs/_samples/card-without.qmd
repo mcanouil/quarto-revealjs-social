@@ -1,0 +1,16 @@
+---
+title: "Without the filter"
+pagetitle: "Link card, without the filter"
+deck: deck-without.html
+link: "https://example.com/my-talk/"
+image-base: "https://example.com/my-talk/"
+filters:
+  - link-card.lua
+format:
+  html:
+    theme: cosmo
+    page-layout: custom
+    title-block-style: none
+    css: link-card.css
+    embed-resources: true
+---

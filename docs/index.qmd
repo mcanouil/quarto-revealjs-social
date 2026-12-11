@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -59,6 +60,24 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 :::
 
 :::
+
+:::
+
+## See what a link shows
+
+A chat app builds the card for a shared link from the Open Graph and Twitter tags in the head of the page.
+These pictures draw that card from the head of two real decks.
+Both decks have the same front matter, and only one of them lists the filter.
+
+Quarto writes none of these tags for a deck outside a website, so the second deck has no card to draw.
+
+::: {layout-ncol=3}
+
+![The deck with the filter shows a card with its image, host, title and description.](assets/gallery/social-html-card-with.png){group="card" fig-alt="A link card drawn from the deck head with the filter: a dark blue image, the host example.com, the title The Grammar of Graphics Assembles, its description, and the two handles. Every tag in the list below it is marked set." width="800" height="500" loading="lazy"}
+
+![The deck without the filter leaves the link as plain text.](assets/gallery/social-html-card-without.png){group="card" fig-alt="The same link drawn from the deck head without the filter: only the bare address and a note that no Open Graph tags were found. Every tag in the list below it is marked missing." width="800" height="500" loading="lazy"}
+
+![The attribution slide of the deck explains the two handles.](assets/gallery/social-revealjs-attribution.png){group="card" fig-alt="A slide titled Attribution that shows the twitter-card site and creator keys and says they give the twitter:site and twitter:creator tags." width="1280" height="720" loading="lazy"}
 
 :::
 
