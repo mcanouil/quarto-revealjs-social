@@ -100,7 +100,7 @@ The deck this site renders receives sixteen tags with no filter.
 The filter writes nineteen: five the deck did not have, and fourteen it already had, which then appear in the head twice.
 :::
 
-| | Tags |
+| Source | Tags |
 | --- | --- |
 | Written by Quarto only | `twitter:image-width`, `twitter:image-height` |
 | Written by the filter only | `description`, `og:type`, `og:url`, `og:image:type`, `og:image:secure_url` |

@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -59,6 +60,22 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 :::
 
 :::
+
+:::
+
+## See what a link shows
+
+A chat app builds the card for a shared link from the Open Graph and Twitter tags in the head of the page.
+These pictures draw that card from the head of two real decks.
+Both decks have the same front matter, and only one of them lists the filter.
+
+Quarto writes none of these tags for a deck outside a website, so the second deck has no card to draw.
+
+::: {layout-ncol=2}
+
+![The deck with the filter shows a card with its image, host, title and description.](assets/gallery/social-html-card-with.png){group="card" fig-alt="A link card drawn from the deck head with the filter: a dark blue image, the host example.com, the title The Grammar of Graphics Assembles, its description, and Published by @quarto_pub, by @mcanouil. Below it, eight tags from og:title to twitter:creator are each marked set." width="480" height="500" loading="lazy"}
+
+![The deck without the filter leaves the link as plain text.](assets/gallery/social-html-card-without.png){group="card" fig-alt="The same link drawn from the deck head without the filter: only the bare address https://example.com/my-talk/ and a note that the head has no Open Graph tags. Below it, the same eight tags are each marked missing." width="480" height="500" loading="lazy"}
 
 :::
 

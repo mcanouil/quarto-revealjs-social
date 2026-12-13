@@ -1,0 +1,35 @@
+---
+title: "The Grammar of Graphics Assembles"
+description: "A talk on a native Typst grammar-of-graphics package."
+site-url: "https://example.com/my-talk/"
+image: "card.svg"
+image-alt: "A dark blue card with the title of the talk."
+open-graph:
+  image-width: 1200
+  image-height: 630
+  site-name: "Conference talks"
+twitter-card:
+  site: "@quarto_pub"
+  creator: "@mcanouil"
+lang: en-GB
+format:
+  revealjs:
+    output-file: deck-without.html
+
+---
+
+## Why a grammar
+
+A plot is a mapping from data to marks, and a grammar names the parts of that mapping.
+
+## Attribution {#attribution}
+
+The card names the site that published the deck and the person who wrote it.
+
+```yaml
+twitter-card:
+  site: "@quarto_pub"
+  creator: "@mcanouil"
+```
+
+These keys give the `twitter:site` and `twitter:creator` tags.
