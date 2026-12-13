@@ -13,13 +13,8 @@ shots:
   - name: social-html-card-with
     source: _output/card-with.html
     kind: html
-    viewport: {width: 800, height: 500}
+    viewport: {width: 480, height: 500}
   - name: social-html-card-without
     source: _output/card-without.html
     kind: html
-    viewport: {width: 800, height: 500}
-  - name: social-revealjs-attribution
-    source: _output/deck-with.html
-    kind: revealjs
-    target: "#/attribution"
-    viewport: {width: 1280, height: 720}
+    viewport: {width: 480, height: 500}

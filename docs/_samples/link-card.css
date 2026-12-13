@@ -1,5 +1,5 @@
 body { font-family: Helvetica, Arial, sans-serif; background: #eef1f6; margin: 0; }
-.lc-wrap { box-sizing: border-box; width: 800px; height: 500px; padding: 20px 180px; display: flex; flex-direction: column; justify-content: center; }
+.lc-wrap { box-sizing: border-box; width: 480px; height: 500px; padding: 20px; display: flex; flex-direction: column; justify-content: center; }
 .lc-card { flex: none; background: #fff; border: 1px solid #cdd5e2; border-radius: 12px; overflow: hidden; }
 .lc-image { display: block; width: 100%; aspect-ratio: 1200 / 630; object-fit: cover; background: #dde3ee; }
 .lc-body { padding: 12px 16px 14px; }
