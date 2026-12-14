@@ -14,5 +14,5 @@ body { font-family: Helvetica, Arial, sans-serif; background: #eef1f6; margin: 0
 .lc-tags code { background: none; padding: 0; color: inherit; }
 .lc-set { background: #d8f0de; color: #14532d; }
 .lc-missing { background: #f8dcdc; color: #7f1d1d; }
-#title-block-header, header#title-block-header { display: none; }
+#title-block-header { display: none; }
 #quarto-content, #quarto-document-content { margin: 0; padding: 0; }
