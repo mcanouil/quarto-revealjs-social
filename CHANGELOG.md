@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: A wrong option no longer stops a Quarto 2 build. Both versions now show a warning and write the page.
+
 ## 1.2.0 (2026-12-02)
 
 - feat: Add the guard for the `enabled` switch.
